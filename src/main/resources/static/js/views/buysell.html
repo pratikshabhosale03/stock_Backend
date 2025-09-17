@@ -1,0 +1,33 @@
+<!-- <div class="oj-hybrid-padding">
+  <h1>Buy/Sell Stocks</h1>
+  <div>
+    <label>Stock Symbol:</label>
+    <input type="text" data-bind="value: symbol" placeholder="e.g. TCS" />
+
+    <label>Quantity:</label>
+    <input type="number" data-bind="value: quantity" min="1" />
+
+    <label>Action:</label>
+    <select data-bind="value: action">
+      <option value="Buy">Buy</option>
+      <option value="Sell">Sell</option>
+    </select>
+
+    <button data-bind="click: executeTrade">Execute Trade</button>
+  </div>
+</div> -->
+
+<div class="oj-flex oj-sm-padding-4x oj-sm-flex-direction-column">
+  <h2>Buy/Sell Stocks</h2>
+
+  <oj-select-single label-hint="Action" value="{{action}}">
+    <oj-option value="buy">Buy</oj-option>
+    <oj-option value="sell">Sell</oj-option>
+  </oj-select-single>
+
+  <oj-input-text label-hint="Stock Name" value="{{stockName}}"></oj-input-text>
+  <oj-input-number label-hint="Quantity" value="{{quantity}}"></oj-input-number>
+
+  <oj-button on-oj-action="[[executeTrade]]">Execute</oj-button>
+</div>
+

@@ -1,0 +1,41 @@
+<!--
+ Copyright (c) 2014, 2025, Oracle and/or its affiliates.
+ Licensed under The Universal Permissive License (UPL), Version 1.0
+ as shown at https://oss.oracle.com/licenses/upl/
+ -->
+ <!-- <div class="oj-hybrid-padding">
+  <h1>Dashboard Content Area</h1>
+  <div>
+      To change the content of this section, you will make edits to the dashboard.html file located in the /js/views folder.
+  </div>
+</div>
+  -->
+<!--<div class="oj-hybrid-padding">
+  <h1 data-bind="text: title"></h1>
+
+  <oj-table data="[[holdingsDataProvider]]" layout="fixed" class="oj-table-stretch">
+    <oj-table-column header-text="Symbol" data="symbol"></oj-table-column>
+    <oj-table-column header-text="Quantity" data="quantity"></oj-table-column>
+    <oj-table-column header-text="Price" data="price"></oj-table-column>
+    <oj-table-column header-text="Value">
+      <template slot="cellTemplate" data-oj-as="row">
+        <span data-bind="text: row.data.quantity * row.data.price"></span>
+      </template>
+    </oj-table-column>
+  </oj-table>
+
+  <h2>Total Portfolio Value: ₹<span data-bind="text: totalValue"></span></h2>
+</div> -->
+
+<div class="oj-flex oj-sm-padding-4x">
+  <h2>My Holdings</h2>
+  <p>Total Value: ₹<span data-bind="text: totalValuation"></span></p>
+
+  <oj-table data="[[holdingsDataProvider]]" columns='[
+    {"headerText": "Stock Name", "field": "stockName"},
+    {"headerText": "Quantity", "field": "quantity"},
+    {"headerText": "Price", "field": "price"},
+    {"headerText": "Valuation", "field": "valuation"}
+  ]'></oj-table>
+</div>
+

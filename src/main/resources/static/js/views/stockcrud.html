@@ -1,0 +1,22 @@
+<div class="oj-flex oj-sm-padding-4x oj-sm-flex-direction-column">
+  <h2>Manage Stocks</h2>
+
+  <oj-table
+    data="[[dataProvider]]"
+    columns='[
+      {"headerText": "Name", "field": "stockName"},
+      {"headerText": "Price", "field": "stockPrice"},
+      {"headerText": "Quantity", "field": "stockQty"}
+    ]'
+    selection-mode='{"row": "single"}'
+    on-oj-row-action="[[selectStock]]">
+  </oj-table>
+
+  <oj-input-text label-hint="Stock Name" value="{{stockName}}"></oj-input-text>
+  <oj-input-number label-hint="Price" value="{{stockPrice}}"></oj-input-number>
+  <oj-input-number label-hint="Quantity" value="{{stockQty}}"></oj-input-number>
+
+  <oj-button on-oj-action="[[addStock]]">Add</oj-button>
+  <oj-button on-oj-action="[[updateStock]]">Update</oj-button>
+  <oj-button on-oj-action="[[deleteStock]]">Delete</oj-button>
+</div>
